@@ -1,0 +1,2 @@
+# The USB-C connector is wired straight to the ESP32-S3
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

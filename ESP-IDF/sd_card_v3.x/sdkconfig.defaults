@@ -1,0 +1,11 @@
+# The chip that idf.py build uses when no other is chosen
+CONFIG_IDF_TARGET="esp32s3"
+
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# The USB-C connector is wired straight to the ESP32-S3
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# Show long file names, not only DOS 8.3 names
+CONFIG_FATFS_LFN_HEAP=y

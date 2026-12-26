@@ -1,3 +1,4 @@
+CONFIG_IDF_TARGET="esp32c6"
 CONFIG_FREERTOS_HZ=1000
 CONFIG_ESP_TASK_WDT=n
 CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
@@ -18,3 +19,7 @@ CONFIG_FREERTOS_PLACE_FUNCTIONS_INTO_FLASH=y
 
 # twai driver uses assert in the ISR code path
 CONFIG_COMPILER_OPTIMIZATION_ASSERTIONS_DISABLE=y
+
+# These examples use the older CAN (TWAI) driver, driver/twai.h. ESP-IDF v6 stops the build with a
+# deprecation warning about it unless this is set. ESP-IDF v5 has no such setting and ignores it
+CONFIG_TWAI_SUPPRESS_DEPRECATE_WARN=y
