@@ -1,3 +1,5 @@
+> **New:** [cases with STEP and STL files](Cases%20with%20STEP%20and%20STL) for the v2.5, v3.4 and v6.0 boards, the OBD2 connector boards, the SD reader, the displays and the thermal camera. Drawn on the computer, not printed yet. The housings below are the originals.
+
 # RejsaCAN v3.x ESP32-S3
 
 Three housings done so far:
