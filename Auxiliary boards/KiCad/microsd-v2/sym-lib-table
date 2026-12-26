@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "rejsacan-aux")(type "KiCad")(uri "${KIPRJMOD}/../lib/rejsacan-aux.kicad_sym")(options "")(descr "RejsaCAN auxiliary boards"))
+)

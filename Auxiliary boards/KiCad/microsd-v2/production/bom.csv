@@ -1,0 +1,6 @@
+Reference,Value,Footprint,Manufacturer,MPN,LCSC,Description,Qty
+C1,10uF,C_0603_1608Metric,,,,Ceramic capacitor 10uF 10 V X5R 0603: card supply,1
+C2,100nF,C_0402_1005Metric,,,,Ceramic capacitor 100nF 16 V X7R 0402: card supply,1
+J1,RejsaCAN v2.x,PinHeader_1x06_P2.54mm_Vertical,,,,"Pin header or low socket 1x06, 2.54 mm, 4 mm gap or more",1
+J2,MR01A-01211,microSD_ATOM_MR01A-01211,ATOM,MR01A-01211,C479742,"Micro SD card socket, the same part as on RejsaCAN v3.4",1
+"R1,R2,R3,R4",10k,R_0402_1005Metric,,,,"Resistor 10k 5% 0402: DAT1 pull-up, unused in SPI mode,Resistor 10k 5% 0402: DAT2 pull-up, unused in SPI mode,Resistor 10k 5% 0402: MISO pull-up,Resistor 10k 5% 0402: SS pull-up, card idle at start",4

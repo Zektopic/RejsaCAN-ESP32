@@ -1,0 +1,3 @@
+Reference,Value,Footprint,Manufacturer,MPN,LCSC,Description,Qty
+J1,OBD2 plug,OBD2_J1962_Male_16P_Straight,,,,"OBD2 (SAE J1962) 16-pin male plug, straight solder tails, 4.0 mm pitch, 8.6 mm between rows",1
+J2,RejsaCAN v3.x,RightAngleHeader_1x15_P2.54mm,,,,"Right-angle pin header 1x15, 2.54 mm, long pins through this board, bent legs into the RejsaCAN",1
