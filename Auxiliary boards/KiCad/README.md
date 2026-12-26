@@ -35,7 +35,7 @@ Each folder holds the KiCad project, pictures, and a `production` folder with th
 The same pins as in the two original gerber sets, and they agree with three published SAE J1962 pin tables. This is for 12 V cars only: the 24 V version of the socket has 24 V on pin 16. The plug boards have no fuse of their own.
 
 - Changes on the angled board and the v6.x board: header holes 1.0 mm instead of 0.89 mm so that normal pins go in easily, wider 12 V track (1.5 mm on both layers), rounded corners, more labels. Every hole is where it was.
-- The angled board: solder the straight pins of a right-angle header here and the bent pins into the RejsaCAN.
+- The angled board: solder the straight pins of a right-angle header here and the bent pins into the RejsaCAN. The header goes on the back of the RejsaCAN, with the bent pins pointing over the solder side of the plug, so the ESP32 side faces the plug as in the original photos.
 - The sandwich boards: keep about 5.2 mm between the boards, for example 2.5 mm of header plastic and a 2.7 mm spacer. RejsaCAN v3.2 to v3.4 have the card slot on the back, right over the solder ends of OBD2 pins 7, 8, 15 and 16.
 
 ## Micro SD card reader

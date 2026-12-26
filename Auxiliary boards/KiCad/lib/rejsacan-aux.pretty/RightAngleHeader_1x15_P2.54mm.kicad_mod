@@ -3,11 +3,11 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Right-angle pin header 1x15 turned round: straight pins through this board, plastic flat on it, bent legs towards +x into a board standing at 90 degrees")
+	(descr "Right-angle pin header 1x15 turned round: straight pins through this board, plastic flat on it, bent legs towards -x into a board standing at 90 degrees")
 	(property "Reference" "REF**"
 		(at 0 -3 0)
 		(layer "F.SilkS")
-		(uuid "b14c32e6-c14c-40d2-aa4a-2e6693fa114c")
+		(uuid "ed457161-a533-4740-99aa-66df69416beb")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,7 @@
 	(property "Value" "RightAngleHeader_1x15_P2.54mm"
 		(at 0 -4.5 0)
 		(layer "F.Fab")
-		(uuid "64485c63-e142-48b0-a106-5189168470fc")
+		(uuid "db38616a-5ecd-4a24-8b48-d8db061ad883")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "af19b818-d44c-4c9d-9286-75afe3ee211c")
+		(uuid "cbb604c6-1bcb-4edd-b9e7-33ee789a6382")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3793f35c-7055-4364-bf0d-3cb81005b8e2")
+		(uuid "9518bc43-242c-4740-bbc7-1733a7943992")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "ee453ad6-0f24-426e-a928-e7038c90051c")
+		(uuid "72799612-3dcc-4b94-b6b8-010f246b1a75")
 	)
 	(fp_rect
 		(start -1.27 -1.27)
@@ -70,12 +70,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "9a47a15e-e0a6-416c-99b9-15fc7906ef84")
+		(uuid "eed9aed3-4118-415b-9ed7-a371e736669b")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ea3ea8d4-b63e-4df6-8c19-95844006a605")
+		(uuid "1639b2f4-ce87-4cd8-bf95-a3e4cb19c478")
 		(effects
 			(font
 				(size 1 1)
@@ -89,7 +89,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "71208651-8e57-4617-80f1-4dab8504ccea")
+		(uuid "70f6e59a-c9a8-4b91-be35-7f0755b3725a")
 	)
 	(pad "2" thru_hole circle
 		(at 0 2.54)
@@ -97,7 +97,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "90323197-d63a-4a0b-9b2c-8381a4cf1241")
+		(uuid "2ea81618-82d5-4e9a-99ad-261c3d42b4c7")
 	)
 	(pad "3" thru_hole circle
 		(at 0 5.08)
@@ -105,7 +105,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "d70fc0c0-dd05-4304-bea7-cdf1a11c4efc")
+		(uuid "88011b15-8f97-469a-a863-24f43b934581")
 	)
 	(pad "4" thru_hole circle
 		(at 0 7.62)
@@ -113,7 +113,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b0e53fc9-1098-4abc-8ac7-1d1ec03572e2")
+		(uuid "95d02def-dd14-410f-a7c4-0a57c7952a27")
 	)
 	(pad "5" thru_hole circle
 		(at 0 10.16)
@@ -121,7 +121,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b1c90fd4-7b34-4ef9-afb1-c78d3075a275")
+		(uuid "5d556bbb-f534-41fd-9864-85bdfce7d4be")
 	)
 	(pad "6" thru_hole circle
 		(at 0 12.7)
@@ -129,7 +129,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8102dd61-2627-4783-9a5b-8dc7bf47b89c")
+		(uuid "a56d4fb4-64df-4697-b3b7-8e63537c6951")
 	)
 	(pad "7" thru_hole circle
 		(at 0 15.24)
@@ -137,7 +137,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c8ce1f01-6c3f-48df-a106-2a39d8ec1897")
+		(uuid "16be79a2-788e-48d0-b1b8-4feb0c26e67e")
 	)
 	(pad "8" thru_hole circle
 		(at 0 17.78)
@@ -145,7 +145,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "edd51412-4475-44de-a565-917a311714d4")
+		(uuid "3afccc76-f1ad-4c63-9be6-b2519d480ec6")
 	)
 	(pad "9" thru_hole circle
 		(at 0 20.32)
@@ -153,7 +153,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "3683a4fd-159f-4058-87c4-8d0a23f64172")
+		(uuid "1a61c1e9-a2de-4d3c-b03c-21da48a24da0")
 	)
 	(pad "10" thru_hole circle
 		(at 0 22.86)
@@ -161,7 +161,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "28109d0a-6a3f-4e77-b617-6a348a6c3760")
+		(uuid "7c0d9e99-8ad6-4242-8d03-ebfaeeb47253")
 	)
 	(pad "11" thru_hole circle
 		(at 0 25.4)
@@ -169,7 +169,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "348d8cb0-41da-49f1-ba9b-421c4d29b040")
+		(uuid "aa9eeac3-bd5c-4034-b6d5-ac143648e53b")
 	)
 	(pad "12" thru_hole circle
 		(at 0 27.94)
@@ -177,7 +177,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "cb5d8458-23bf-4e71-9044-30695d270ce6")
+		(uuid "4d623445-2633-454c-b85a-78c90e23aeee")
 	)
 	(pad "13" thru_hole circle
 		(at 0 30.48)
@@ -185,7 +185,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c8cddede-2d79-415d-bfaa-05fce775a2b3")
+		(uuid "01bb69e5-6ee7-4f25-98ac-e0e0d3507df1")
 	)
 	(pad "14" thru_hole circle
 		(at 0 33.02)
@@ -193,7 +193,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "740bab52-51a2-4136-920c-8b6f9fd42350")
+		(uuid "c66b3744-9bfb-42e9-8c14-c0e715281d74")
 	)
 	(pad "15" thru_hole circle
 		(at 0 35.56)
@@ -201,7 +201,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "e53627f1-e3e7-415a-948c-b872c842762b")
+		(uuid "2f67efc6-14cb-4792-b591-3b358c23e033")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/../lib/3dmodels/RightAngleHeader_1x15.step"
