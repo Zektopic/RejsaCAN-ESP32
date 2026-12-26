@@ -13,7 +13,6 @@ if 'angled' in n:
     P=[]
     for s in aux('obd2-angled-v3'):
         c=s.BoundingBox()
-        if c.xmax>21.5: continue            # header legs: the model bends them the other way round, see the README
         t=cq.Matrix([[0,0,-1,xb+1.6],[0,-1,0,b.pad12v-1.27],[-1,0,0,-1.27+19.56]]); P.append(s.transformGeometry(t))
     S['connector board']=P
 if 'sandwich-v6' in n: S['connector board']=mv(aux('obd2-sandwich-v6'),0,37.21,-sandwich_case.GAP-1.6)

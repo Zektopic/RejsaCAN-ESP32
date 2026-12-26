@@ -33,7 +33,7 @@ def make(b,label=None):
     keep=None
     for n,a,c,d,e,h in b.top: q=box(a-.3,c+.3,d-.3,e+.3,PCB-.05,PCB+h+.4); keep=q if keep is None else keep.union(q)
     for n,a,c,d,e,h in b.bot: keep=keep.union(box(a-.3,c+.3,d-.3,e+.3,-h-.4,.05))
-    for x,y in b.pads+b.term: keep=keep.union(cyl(x,y,-2.0,PCB+2.0,2.9))
+    for x,y in b.pads+b.term: keep=keep.union(cyl(x,y,-2.0,PCB+2.8,2.9))      # the header pins stick out 2.1 mm in front
     pcbk=box(o[0]-.25,o[1]+.25,o[2]-.3,o[3]+.3,o[4]-.3,o[5]+.3).union(box(b.W-3.6,xb+.2,b.pads[0][1]-1.5,b.pads[14][1]+1.5,-3.1,.05)); keep=keep.union(pcbk)
     for x,y in b.holes:
         base=base.union(cyl(x,y,z0-.5,0,5.6).union(cyl(x,y,z0-.5,z0+1.3,BOSS_D)).intersect(outer).cut(keep))

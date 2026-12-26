@@ -67,7 +67,7 @@ These cases are not waterproof. Before driving, check that nothing can fall into
 
 ## What was checked on the computer
 
-- No overlap between any case and the STEP models of the new KiCad boards, except for the plug and the bent header legs. Those two are only rough in the board models, so a closer plug model was used here and the legs were left out.
+- No overlap between any case and the STEP models of the new KiCad boards, except for the plug. It is only a rough block in the board models, so a closer plug model was used here.
 - The lids lift off and the boards lift out in a straight line, and the front plates slide in without touching anything. The lids of cable-v6.0 and the thermal cases tilt out of a spring hook.
 - At least 0.2 mm of air round the parts, except where the case holds the plug by its groove (0.1 mm each side) and where the display glass rests on the frame.
 - Every part is one closed solid. Heat, vibration and the force of plugging in were not simulated.
