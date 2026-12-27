@@ -5,16 +5,17 @@ G=.4; GY=.3; WALL=2.4; FLOOR=2.2; ROOF=2.0; ZA=4.6; CHAN=9.6; CABLE=6.4
 SCREW_CLEAR,SCREW_PILOT,HEAD_D,HEAD_H=2.9,2.1,5.4,2.0    # M2.5 x 10 pan head, thread forming or plain
 BOSS_D=9.0                                                 # wide foot that carries the screw head
 LIP_H,LIP_T,LIP_C=1.2,1.1,.2
+USB_W,USB_H,USB_Y=12.8,7.0,.8    # USB-C window for the largest plug body (12.35 x 6.5), and how far it reaches past the board edge
 def rbox(x0,x1,y0,y1,z0,z1,r): return box(x0,x1,y0,y1,z0,z1).edges('|Z').fillet(r)
 def text(s,x,y,z,size,depth,rot=0):
     return cq.Workplane('XY').text(s,size,depth,combine=False,kind='bold').rotate((0,0,0),(0,0,1),rot).translate((x,y,z))
 def openings(b,base,lid,y0,Y0,Z0,zp=PCB):
-    # USB-C and card openings: thin skin with a recess outside so that plug bodies reach the board edge
+    # USB-C and card openings: a recess outside, and a window that lets the whole plug body reach the socket
     ux,uw,uh=b.usb; uz=PCB+uh/2; skin=y0-.9
     rec=[(ux-6.8,ux+6.8,uz-3.8,uz+3.8)]
     if b.sd: rec.append((min(b.sd[0]-.8,ux-6.8),max(b.sd[1]+.8,ux+6.8),Z0-1,uz))
     for a,c,d,e in rec: q=box(a,c,Y0-1,skin,d,e); base=base.cut(q); lid=lid.cut(q)
-    q=rbox(ux-5.0,ux+5.0,-1,1,0,4.1,1.6).rotate((0,0,0),(1,0,0),90) if 0 else box(ux-5.0,ux+5.0,Y0-1,y0+.3,uz-2.0,uz+2.0); base=base.cut(q); lid=lid.cut(q)
+    q=box(ux-USB_W/2,ux+USB_W/2,Y0-1,USB_Y,uz-USB_H/2,uz+USB_H/2); base=base.cut(q); lid=lid.cut(q)
     if b.sd: base=base.cut(box(b.sd[0]+.6,b.sd[1]-.6,Y0-1,y0+.3,-b.sd[3]-.35,zp+3 if zp else .2))
     return base,lid
 def face_features(b,lid,x0,z1,Z1,vents=True,reach=12.5):

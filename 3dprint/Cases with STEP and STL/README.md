@@ -1,8 +1,19 @@
 # Cases for the RejsaCAN boards (STEP + STL)
 
-Thirteen cases that cover the main boards v2.5, v3.4 and v6.0 and the auxiliary boards. Every case comes as STEP (to edit), as STL (already turned the way it prints best) and as a STEP file with the board inside. The older housings in the folder above are unchanged.
+Thirteen cases that cover the main boards v2.5, v3.4 and v6.0 and the auxiliary boards. Every case comes as a FreeCAD project with the board inside, as STEP (to edit), as STL (already turned the way it prints best) and as a STEP file with a simple board inside. The older housings in the folder above are unchanged.
 
 **Nothing here has been printed yet.** The fit was checked on the computer only, against simple models of the boards. Print the gauge and take the measurements below first.
+
+## What changed after the FreeCAD check
+
+All eleven cases with a USB-C opening have new files. If you printed a first version, print the parts with the USB-C opening again.
+
+- **USB-C opening, all eleven:** it was 10 x 4 mm in a thin wall, so a full-size plug stopped 1.2 mm short. It is now 12.8 x 7 mm and the plug goes fully in.
+- **Screw post, v2.5 and v3.4:** one post touched a small resistor in the 3.3 V supply. It is cut back by 0.5 mm there.
+- **Angled lids:** a slope under the widest ledge, so that it prints without support.
+- **SD reader lid:** the wall behind the finger scoop is 0.9 mm instead of 0.5 mm.
+
+![Before and now](images/fixes.png)
 
 ## Which case fits which board
 
@@ -50,7 +61,7 @@ All screws are M2.5 pan head and cut their own thread in the plastic. The sizes 
 
 - **Material:** ASA or ABS. A closed car in the sun gets hot enough to soften PLA, and PETG is the minimum. PLA is fine for test prints.
 - **Settings:** 0.2 mm layers, 0.4 mm nozzle, 3 walls, 30 % infill. No supports are needed when the STL files are used as they lie.
-- **Angled lids** stand on the plug face. Use a 5 mm brim.
+- **Angled lids** stand on the plug face. Use a 5 mm brim. Inside, a few ledges of up to 2.6 mm hang free. They come out a little rough, which does no harm.
 - **Moving buttons:** the button tongues are part of the lid. Free the slots with a knife if they fuse.
 
 ## Putting them together
@@ -67,10 +78,12 @@ These cases are not waterproof. Before driving, check that nothing can fall into
 
 ## What was checked on the computer
 
+In FreeCAD 1.1.3 after the changes, and with the scripts below. Both use the same geometry engine, so this does not replace a test print.
+
 - No overlap between any case and the STEP models of the new KiCad boards, except for the plug. It is only a rough block in the board models, so a closer plug model was used here.
 - The lids lift off and the boards lift out in a straight line, and the front plates slide in without touching anything. The lids of cable-v6.0 and the thermal cases tilt out of a spring hook.
 - At least 0.2 mm of air round the parts, except where the case holds the plug by its groove (0.1 mm each side) and where the display glass rests on the frame.
-- Every part is one closed solid. Heat, vibration and the force of plugging in were not simulated.
+- The largest USB-C plug body (12.35 x 6.5 mm) goes fully in with 0.2 mm to spare. Every part is one closed solid. Heat, vibration and the force of plugging in were not simulated.
 
 ## The older housings in the folder above
 
@@ -80,7 +93,9 @@ These cases are not waterproof. Before driving, check that nothing can fall into
 
 ## Changing a case
 
-The cases are drawn in Python with [CadQuery](https://github.com/CadQuery/cadquery). Board sizes are in `source/boards.py`.
+**In FreeCAD:** open the `.FCStd` file in the folder of the case. The table **Sizes (change these)** holds the USB-C opening and the space at the resistors. Change a number and recompute. The rest of the case is the first version as a plain solid, which you can cut and add to. The thermal camera cases had no fault, so they are plain solids only. To print a changed part, select it and choose File > Export.
+
+**In Python:** the scripts give the same shapes. They are written with [CadQuery](https://github.com/CadQuery/cadquery). Board sizes are in `source/boards.py`.
 
 ```
 pip install cadquery

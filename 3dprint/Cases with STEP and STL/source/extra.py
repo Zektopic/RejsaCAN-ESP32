@@ -13,7 +13,7 @@ def sd_case():
     base,lid,i=cc.make(b,label='v2.5 SD',ZA=t+.7-PCB,add_on=[(x0,x1,y0,y1,z,t),(x0-6,x0,SDY-6,SDY+6,z+PCB,t),(28.0,31,21.5,37.4,PCB,z)])
     Z1=i['z1']; X0=i['box'][0]
     lid=lid.cut(box(X0-1,-.2,SDY-6.2,SDY+6.2,z+PCB+.1,z+PCB+2.1))                    # card slot
-    scoop=cq.Workplane('XY',origin=(X0-1.5,SDY,z+PCB-1.2)).circle(8.5).extrude(20).intersect(box(X0-9,-.9,0,60,z,40)); lid=lid.cut(scoop)
+    scoop=cq.Workplane('XY',origin=(X0-1.5,SDY,z+PCB-1.2)).circle(8.5).extrude(20).intersect(box(X0-9,-1.3,0,60,z,40)); lid=lid.cut(scoop)
     for y in(8.5,11.5,14.5,17.5): lid=lid.cut(rbox(2.8,10.6,y-.75,y+.75,Z1-ROOF-1,Z1+1,.7))
     return base,lid,i
 # ---- spacers under the pin headers
