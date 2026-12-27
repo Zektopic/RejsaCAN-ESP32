@@ -47,6 +47,8 @@ def make(b,label=None):
             base=base.cut(cyl(x,y,Z0-1,3,SCREW_CLEAR)).cut(cyl(x,y,Z0-1,Z0+HEAD_H,HEAD_D)); lid=lid.cut(cyl(x,y,0,PCB+9.5,SCREW_PILOT))
     # strips behind both ends and fins behind
     for c,d in((y0-.2,o[2]+1.6),(o[3]-1.6,y1+.2)): lid=lid.union(box(b.W+.15,xb-.15,c,d,PCB+.2,zt+.3))
+    # slope under the wider strip, so that it prints without support (the lid prints with the plug side down)
+    ys,yw=o[3]+.3,b.holes[3][1]-2.8; lid=lid.union(cq.Workplane('XY',origin=(0,0,PCB+.2)).polyline([(xb-.2,ys),(xb-.15,ys),(xb-.15+yw-ys,yw),(xb-.15+yw-ys,yw+.3),(xb-.2,yw+.3)]).close().extrude(zt+.1-PCB))
     # fins behind the top edge of the connector board take the push when it is plugged in
     for y in(yc-10,yc,yc+10): lid=lid.union(box(xb-2.6,xb-.15,y-1,y+1,o[5]-2.2,zt+.4))
     lid=lid.cut(ring(1.3).intersect(prof(below(1.2),Y0,Y1)))
