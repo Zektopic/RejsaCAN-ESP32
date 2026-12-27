@@ -1,0 +1,22 @@
+v6.0 F: copper original 497.81 mm2, KiCad 493.15 mm2, common 97.34 % ; only original (>0.1 mm wide) 6.19, only KiCad 3.04
+v6.0 I1: copper original 799.21 mm2, KiCad 768.89 mm2, common 96.07 % ; only original (>0.1 mm wide) 15.07, only KiCad 0.13
+v6.0 I2: copper original 597.17 mm2, KiCad 604.93 mm2, common 99.74 % ; only original (>0.1 mm wide) 0.73, only KiCad 4.08
+v6.0 B: copper original 525.84 mm2, KiCad 516.84 mm2, common 96.97 % ; only original (>0.1 mm wide) 6.51, only KiCad 0.88
+v6.0 pads: 242 of 246 at the same place and size (largest shift 0.1 um); others [('F', 17.087, 14.166, None, 0.06, 0.225), ('F', 14.224, 0.889, ('R', (0.61, 0.813)), 0.052, 0.272), ('F', 14.986, 0.889, ('R', (0.61, 0.813)), 0.052, 0.272), ('B', 11.832, 28.012, ('POLY', (0.724, 0.124, 0.124, 0.724, -0.724, 0.724, -0.724, -0.724, 0.724, -0.724, 0.724, 0.124)), 0.07, 0.0)]
+v6.0 plated holes: original 176, KiCad 175; round ones off: []; slots [(3.81, 2.53, 0.61, True), (3.81, 6.56, 0.61, True), (12.45, 2.53, 0.61, True), (12.45, 6.56, 0.61, True)]
+v6.0 unplated holes: original 4, KiCad 4, worst offset 0.012 mm
+v6.0 F_Mask: original 180.39 KiCad 182.31 only original 0.225 only KiCad 2.438
+    only original at [14.66, 0.46, 15.31, 1.32]
+    only original at [13.9, 0.46, 14.55, 1.32]
+    only KiCad at [15.48, 4.1, 16.51, 5.13]
+    only KiCad at [10.67, 6.26, 11.37, 6.96]
+    only KiCad at [7.48, 4.1, 8.51, 5.13]
+    only KiCad at [4.89, 6.26, 5.59, 6.96]
+v6.0 B_Mask: original 165.73 KiCad 168.31 only original 0.000 only KiCad 2.438
+    only KiCad at [15.48, 4.1, 16.51, 5.13]
+    only KiCad at [10.67, 6.26, 11.37, 6.96]
+    only KiCad at [7.48, 4.1, 8.51, 5.13]
+    only KiCad at [4.89, 6.26, 5.59, 6.96]
+v6.0 F_Paste: original 104.87 KiCad 104.73 only original 0.000 only KiCad 0.000
+v6.0 B_Paste: original 88.16 KiCad 88.13 only original 0.000 only KiCad 0.000
+v6.0 connectivity: original 58 nets, KiCad 58 nets, pads on another net 0

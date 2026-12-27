@@ -44,6 +44,10 @@ click to get full schematics
 
 <a href=https://github.com/MagnusThome/RejsaCAN-ESP32/tree/main/Schematics><img src=https://github.com/MagnusThome/RejsaCAN-ESP32/assets/32169384/1679f1cd-1905-4c42-a11c-f8b68e32965e></a>
 
+## KiCad versions
+
+Editable KiCad projects of the current boards (v2.5, v3.4 and v6.0), with fresh gerbers, parts lists and 3D models, are in the <a href=KiCad>KiCad folder</a>. They are rebuilt from the original files and have not been built yet.
+
 ## The board is based around an ESP32 or ESP32-S3 chip
 
 The ESP32-S3 is a very nice and capable chip that supports a mind boggling range of different communication standards and hardware auxiliaries making it a very versatile "hub" for shuffling data between different systems.  
