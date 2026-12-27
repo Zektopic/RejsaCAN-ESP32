@@ -1,0 +1,7 @@
+Reference,Value,Footprint,Manufacturer,MPN,LCSC,Description,Qty
+C1,100nF,C_0603_1608Metric,,,,Ceramic capacitor 100nF 16 V X7R 0603: display reset delay,1
+C2,10uF,C_0603_1608Metric,,,,Ceramic capacitor 10uF 10 V X5R 0603: display supply,1
+J1,RejsaCAN v2.x,PinHeader_1x11_P2.54mm_Vertical,,,,"Pin socket or header 1x11, 2.54 mm, to the RejsaCAN",1
+J2,2.8in SPI display,PinRow_1x14_P2.54mm,,,,"Pin row 1x14, 2.54 mm, solder to the display header",1
+J3,Display SD card,PinRow_1x04_P2.54mm,,,,Four wire pads for the SD row of the display,1
+"R1,R2,R3,R4",10k,R_0603_1608Metric,,,,"Resistor 10k 5% 0603: SD_CS pull-up,Resistor 10k 5% 0603: TFT_CS pull-up,Resistor 10k 5% 0603: T_CS pull-up,Resistor 10k 5% 0603: display reset",4

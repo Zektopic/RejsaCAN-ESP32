@@ -1,4 +1,6 @@
 # Some extras I made...
+
+**KiCad versions of all these boards, with gerbers and 3D models, are in [KiCad](KiCad).** Not built or tested yet.
   
   
 ## OBD2 connector boards

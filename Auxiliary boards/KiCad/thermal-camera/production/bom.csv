@@ -1,0 +1,7 @@
+Reference,Value,Footprint,Manufacturer,MPN,LCSC,Description,Qty
+C1,100nF,C_0402_1005Metric,,,,Ceramic capacitor 100nF 16 V X7R 0402: sensor supply,1
+C2,10uF,C_0603_1608Metric,,,,Ceramic capacitor 10uF 10 V X5R 0603: sensor supply,1
+D1,1N4007W,D_SOD-123F,,1N4007WF,,Silicon diode 1 A SOD-123F: drops 3.3 V to about 2.6 V for the MLX90621,1
+J1,I2C,PinRow_1x04_P2.54mm,,,,"Pin header 1x04 or wires, 2.54 mm",1
+"R1,R2",2.2k,R_0402_1005Metric,,,,"Resistor 2.2k 5% 0402: SCL pull-up,Resistor 2.2k 5% 0402: SDA pull-up",2
+U1,MLX90640,MLX90640_MLX90621_TO-39,Melexis,MLX90640ESF-BAA-000-TU,,"Thermal camera 32x24, TO-39. The holes also take an MLX90621",1
