@@ -1,0 +1,36 @@
+menu "RejsaCAN board"
+
+    choice REJSACAN_BOARD
+        prompt "Board version"
+        default REJSACAN_BOARD_V2_3 if IDF_TARGET_ESP32
+        default REJSACAN_BOARD_V3_2 if IDF_TARGET_ESP32S3
+        help
+            The version is printed on the circuit board. It decides which GPIO
+            the LEDs, the CAN transceiver, the SD card and the car voltage
+            inputs are on. See components/rejsacan/include/rejsacan_board.h.
+
+        config REJSACAN_BOARD_V2_0
+            bool "v2.0"
+            depends on IDF_TARGET_ESP32
+        config REJSACAN_BOARD_V2_1
+            bool "v2.1"
+            depends on IDF_TARGET_ESP32
+        config REJSACAN_BOARD_V2_2
+            bool "v2.2"
+            depends on IDF_TARGET_ESP32
+        config REJSACAN_BOARD_V2_3
+            bool "v2.3, v2.4 or v2.5"
+            depends on IDF_TARGET_ESP32
+
+        config REJSACAN_BOARD_V3_0
+            bool "v3.0"
+            depends on IDF_TARGET_ESP32S3
+        config REJSACAN_BOARD_V3_1
+            bool "v3.1"
+            depends on IDF_TARGET_ESP32S3
+        config REJSACAN_BOARD_V3_2
+            bool "v3.2, v3.3 or v3.4"
+            depends on IDF_TARGET_ESP32S3
+    endchoice
+
+endmenu

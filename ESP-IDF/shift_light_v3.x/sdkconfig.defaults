@@ -1,0 +1,5 @@
+# The chip that idf.py build uses when no other is chosen
+CONFIG_IDF_TARGET="esp32s3"
+
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
